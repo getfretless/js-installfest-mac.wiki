@@ -55,3 +55,5 @@ It will then prompt you for a password. You can just hit 'enter' (twice) to not 
 If all is well, you should see that your identification and your public key have been saved to `.ssh/id_rsa` and `.ssh/id_rsa.pub` respectively.
 
 You'll test your new key shortly, but first you'll need to create a GitHub account and add your public key to the account.
+
+### [[Next: GitHub|06 GitHub]]
