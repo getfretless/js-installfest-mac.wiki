@@ -15,3 +15,5 @@ $ npm install -g grunt-cli
 You should see an animated cursor for a moment or two, then something like the following:
 
 ![Successful installation](http://davestrus.com/images/npm-install.png)
+
+### [[Next: Atom|04 Atom]]
