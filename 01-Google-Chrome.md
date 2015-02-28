@@ -2,4 +2,4 @@ To author JavaScript applications, you'll want a modern web browser with a JavaS
 
 ## [Download Google Chrome](http://www.google.com/chrome/)
 
-### [[Next: Git for Windows|02 Git for Windows]]
+### [[Next: Terminal and Git|02 Terminal and Git]]
