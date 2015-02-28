@@ -1,42 +1,57 @@
-# About Git for Windows
+# Terminal
 
-Git for Windows provides the fastest way to get started using the Git version control system on Windows. Among other things, the installer includes an application called Git Bash, which emulates a UNIX-style command prompt. We'll make use of Git Bash throughout the setup process.
+You'll be using Terminal throughout the setup process. You can find it at `/Applications/Utilities/Terminal.app`.
 
-## [Download Git for Windows](http://msysgit.github.io/)
+![Terminal.app](http://davestrus.com/images/terminal.png)
 
-# Installation
+You'll be using Terminal frequently enough that we recommend keeping it in your Dock. 
 
-When prompted to select the components to install, we recommend the *Simple context menu* and, for Windows 7 and earlier, the *Quick Launch icon*. Otherwise, the default selections are fine.
+When you launch Terminal, it will run a UNIX shell called Bash. Bash will present a command prompt, indicated by `$`. In this guide, we'll include the `$` symbol when indicating commands that you should run in Bash. You should not type the `$` symbols themselves into Bash.
 
-![We recommend the "Simple context menu" and, for Windows 7 and earlier, the Quick Launch icon.](http://davestrus.com/images/git-01-components.png)
+# About Git
 
-You'll want to be able to use the `git` command from any folder. The next screen offers three options for setting that up. We recommend the second option: *Use Git from the Windows Command Prompt*.
-
-![Choose "Use Git from the Windows Command Prompt"](http://davestrus.com/images/git-02-path.png)
-
-Next, you'll be offered some choices for how line-breaks should be stored in your code. We recommend the second option, even on Windows: *Checkout as-is, commit Unix-style line endings*.
-
-![Choose "Checkout as-is, commit Unix-style line endings"](http://davestrus.com/images/git-03-newlines.png)
-
-# Testing your installation
-
-Open the newly installed *Git Bash*. We recommend pinning it to the taskbar for the sake of convenience.
-
-Bash will present a command prompt, indicated by `$`. In this guide, we'll include the `$` symbol when indicating commands that you should run in Bash. You should not type these `$` symbols into Bash.
-
-At the prompt, enter the following command to confirm that your Git installation was successful:
+Git is a distributed version control system. If you have previously installed Xcode and its command-line tools, you may already have Git installed. Find out by entering the following command:
 
 ```shell
 $ git --version
 ```
 
-You should see something like the following:
+If you see something like `git version 2.3.1`, then you already have Git. If not, skip to the next section to install Homebrew. If you have Git, but the version number is lower than 2.3.1, then your version of Git is out of date. Continue to the next step to install Homebrew.
+
+If your Git version is up-to-date, skip to the Git Configuration section.
+
+# Homebrew
+
+[Homebrew](http://brew.sh) is a package manager for OS X. That is, it manages the installation of certain software—especially UNIX tools—and the installed versions of that software.
+
+Install Homebrew with the following command:
 
 ```shell
-git version 1.9.5.msysgit.0
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ```
 
-If your version number is slightly different, that's fine. We just want to confirm that Git is available.
+## Installing Git with Homebrew
+
+If you do not have Git installed at all, or if your version is out of date, run the following command to install the latest version:
+
+```shell
+$ brew install git
+```
+
+Now check your Git version again.
+
+```shell
+$ git --version
+```
+
+You should see an up-to-date version number.
+
+The next time a new version of Git is released, just type the following commands:
+
+```shell
+$ brew update           # This updates Homebrew so it knows about the latest versions.
+$ brew upgrade git      # This upgrades Git itself.
+```
 
 # Configuring Git
 
