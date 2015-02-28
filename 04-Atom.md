@@ -1,7 +1,7 @@
-Atom is free text editor, especially well-suited for editing code. It is, in our opinion, the best completely free editor for Windows.
+Atom is free text editor, especially well-suited for editing code. It is, in our opinion, the best completely free editor with a graphic user interface for Mac.
 
 ## [Download Atom](https://atom.io/)
 
-Atom requires .NET Framework 4.5.2, which will install automatically if you do not already have it.
+You'll use Atom enough that we recommend keeping it in the Dock as well.
 
 ### [[Next: SSH|05 SSH]]
