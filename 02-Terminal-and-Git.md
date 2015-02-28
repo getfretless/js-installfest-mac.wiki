@@ -1,6 +1,6 @@
 # Terminal
 
-You'll be using Terminal throughout the setup process. You can find it at `/Applications/Utilities/Terminal.app`.
+You'll be using Terminal throughout the setup process. You can find it at `/Applications/Utilities/Terminal.app` or by searching for Terminal in Spotlight.
 
 ![Terminal.app](http://davestrus.com/images/terminal.png)
 
