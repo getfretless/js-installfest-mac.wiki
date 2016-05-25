@@ -22,6 +22,8 @@ Copy the contents of your public key to the clipboard with the following command
 $ cat ~/.ssh/id_rsa.pub | pbcopy
 ```
 
+> The `cat` command prints the contents of a text file to the screen—or more accurately, to STDOUT. The `pbcopy` command—which is not a standard UNIX utility, but is included with OS X—copies text to the clipboard. The pipe `|` takes the output from the command on the left and passes it as an argument to the command on the right.
+
 Now go to GitHub settings to add your public key to your account.
 
 ![Click the settings icon in the upper-right of your GitHub page](http://davestrus.com/images/github-03-settings.png)
@@ -49,3 +51,5 @@ You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
 If you see that message, you're in good shape!
+
+### [[Next: MongoDB|07 MongoDB]]
