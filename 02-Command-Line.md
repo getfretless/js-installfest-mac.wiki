@@ -16,7 +16,9 @@ When you launch Terminal or iTerm, it will (by default) run a UNIX shell called 
 
 ## ZSH
 
-I am a big fan of ZSH, which is an alternative to Bash. Even better is [Oh My ZSH!](http://ohmyz.sh/), which is framework for managing ZSH configuration. I highly recommend checking it out. You'll still use Terminal.app or iTerm2 to launch your shell, but it will run ZSH in place of Bash.
+I am a big fan of ZSH, which is an alternative to Bash. Even better is [Oh My ZSH](http://ohmyz.sh/), which is framework for managing ZSH configuration. I highly recommend checking it out. You'll still use Terminal.app or iTerm2 to launch your shell, but it will run ZSH in place of Bash.
+
+I will be using ZSH (with Oh My ZSH) in class, but most of what we'll do works just as well in Bash.
 
 ## Command Line Power User
 

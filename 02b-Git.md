@@ -52,4 +52,8 @@ $ git config --global user.name "Your Full Name"
 $ git config --global user.email "youremailaddress@example.com"
 ```
 
+## GitHub Desktop
+
+[GitHub Desktop](https://desktop.github.com/) is a very nice, free graphical interface for Git. Although we'll use Git from the command-line a great deal, we'll also look at how GitHub Desktop can make certain tasks easier.
+
 ### [[Next: NodeJS|03 NodeJS]]
