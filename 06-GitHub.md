@@ -1,4 +1,6 @@
-# Create a free GitHub account
+# GitHub
+
+## Create a free GitHub account
 
 GitHub is a service for storing your code in the cloud. It's wonderful for collaboration.
 
@@ -10,7 +12,7 @@ On the next screen, you'll see information about GitHub's free and paid plans. T
 
 ![Hit the green "Finish sign up" button.](http://davestrus.com/images/github-02-free.png)
 
-# Add your public key to your GitHub account
+## Add your public key to your GitHub account
 
 To send and receive code between your laptop and GitHub securely, you'll need to add your public SSH key to your GitHub account. **Never copy your private key to another machine unless you are absolutely sure what you're doing.**
 
@@ -32,7 +34,7 @@ Give your SSH Key a name (something to identify the machine on which the key was
 
 ![Paste in the contents of your public key](http://davestrus.com/images/github-06-key-details.png)
 
-# Test your SSH key with your GitHub account
+## Test your SSH key with your GitHub account
 
 Return to Terminal and type the following command:
 
@@ -46,4 +48,4 @@ If all is well, you should see a message like this:
 You've successfully authenticated, but GitHub does not provide shell access.
 ```
 
-If you see that message, you're ready for class!
+If you see that message, you're in good shape!

@@ -1,4 +1,8 @@
-# Check for an existing key
+# SSH
+
+I recommend setting up an SSH key to simplify authentication with GitHub and other services.
+
+## Check for an existing key
 
 Make sure you're in your home directory. You should be by default, but you can double-check with the "print working directory" command: `pwd`
 
@@ -20,7 +24,7 @@ $ ls ~/.ssh/id_rsa
 
 If it prints `/Users/dstrus/.ssh/id_rsa`, then you already have an SSH key and can skip to the next page: [[GitHub|06 GitHub]].
 
-# Generate an SSH key
+## Generate an SSH key
 
 If you do not have an existing key, run the following command, substituting the email address you used earlier, to create one:
 

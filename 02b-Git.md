@@ -1,13 +1,3 @@
-# Terminal
-
-You'll be using Terminal throughout the setup process. You can find it at `/Applications/Utilities/Terminal.app` or by searching for Terminal in Spotlight.
-
-![Terminal.app](http://davestrus.com/images/terminal.png)
-
-You'll be using Terminal frequently enough that we recommend keeping it in your Dock. 
-
-When you launch Terminal, it will run a UNIX shell called Bash. Bash will present a command prompt, indicated by `$`. In this guide, we'll include the `$` symbol when indicating commands that you should run in Bash. You should not type the `$` symbols themselves into Bash.
-
 # About Git
 
 Git is a distributed version control system. If you have previously installed Xcode and its command-line tools, you may already have Git installed. Find out by entering the following command:
@@ -16,7 +6,7 @@ Git is a distributed version control system. If you have previously installed Xc
 $ git --version
 ```
 
-If you see something like `git version 2.3.1`, then you already have Git. If not, skip to the next section to install Homebrew. If you have Git, but the version number is lower than 2.3.1, then your version of Git is out of date. Continue to the next step to install Homebrew.
+If you see something like `git version 2.8.3`, then you already have Git. If not, skip to the next section to install Homebrew. If you have Git, but the version number is lower than 2.8.3 (as of May 25, 2016—Happy 39th birthday, _Star Wars_!), then your version of Git is out of date. Continue to the next step to install Homebrew.
 
 If your Git version is up-to-date, skip to the Git Configuration section.
 
